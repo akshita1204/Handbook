@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coder Army Notes</title>
+</head>
+<body>
+    <center><img src="https://img.freepik.com/premium-photo/global-communication-cartoon-png-sticker-transparent-background_53876-986384.jpg"alt="CoderArmy" width="500" height="300"></center>
+    <center><h2>What is Internet and How does it work?</h2></center>
+    <p>Internet is a global network of computers that are connected to each other. 
+    It is a network of networks that allows computers to communicate with each other and share information.It is not magic. It is not a series of logical solutions to fundamental problems:</p>
+ <center>
+    <table border="1" cellpadding="10" cellspacing="0">
+        <tr>
+            <th>Problem</th>
+            <th>Solution</th>
+        </tr>
+        <tr>
+            <td>Share data between two computers</td>
+            <td>A direct physical link</td>
+        </tr>
+        <tr>
+            <td>Connect many computers efficiently</td>
+            <td>A local network with a central switch</td>
+        </tr>
+        <tr>
+            <td>Connect many networks efficiently</td>
+            <td>An internetwork connected by routers</td>
+        </tr>
+        <tr>
+            <td>Find a specific computer in this massive web</td>
+            <td>A universal IP Address for every device</td>
+        </tr>
+        <tr>
+            <td>Send data reliably and fairly without errors</td>
+            <td>A set of rules (TCP/IP) to break data into small, addressed packets that can be reassembled</td>
+        </tr>
+    </table>
+</center>
+<br><br>
+<hr>
+
+    <center><h2>What is an IP Address?</h2></center>
+     <center><p>An IPv4 (Internet Protocol version 4) address is the classic IP address format everyone is used to seeing.</p></center>
+    <center>
+        <img src="1.png" alt="Internet" width="600" height="400">
+     <h3>Public vs Private IP Address</h3>
+    <table border="1" cellpadding="10" cellspacing="0">
+        <tr>
+            <th>Feature</th>
+            <th>Public IP</th>
+            <th>Private IP</th>
+        </tr>
+        <tr>
+            <td>Meaning</td>
+            <td>Global, unique address on the internet</td>
+            <td>Local address used only inside a private network</td>
+        </tr>
+        <tr>
+            <td>Analogy</td>
+            <td>Company’s main phone number</td>
+            <td>Employee’s internal extension number</td>
+        </tr>
+        <tr>
+            <td>Uniqueness</td>
+            <td>Must be unique worldwide</td>
+            <td>Unique only inside your own network</td>
+        </tr>
+        <tr>
+            <td>Assignment</td>
+            <td>Given by your Internet Service Provider (ISP)</td>
+            <td>Given by your router at home/office</td>
+        </tr>
+        <tr>
+            <td>Examples</td>
+            <td>Google server, Netflix server, your router’s WAN IP</td>
+            <td>192.168.x.x, 10.x.x.x, 172.16.x.x</td>
+        </tr>
+    </table>
+
+    <h3>IPv4 vs IPv6</h3>
+    <table border="1" cellpadding="10" cellspacing="0">
+        <tr>
+            <th>Feature</th>
+            <th>IPv4</th>
+            <th>IPv6</th>
+        </tr>
+        <tr>
+            <td>Address Size</td>
+            <td>32-bit</td>
+            <td>128-bit</td>
+        </tr>
+        <tr>
+            <td>Total Addresses</td>
+            <td>~4.3 billion</td>
+            <td>~340 undecillion (2^128)</td>
+        </tr>
+        <tr>
+            <td>Format</td>
+            <td>Decimal, 4 groups (0–255)</td>
+            <td>Hexadecimal, 8 groups separated by colons</td>
+        </tr>
+        <tr>
+            <td>Example</td>
+            <td>172.217.16.142</td>
+            <td>2001:0db8:85a3:0000:0000:8a2e:0370:7334</td>
+        </tr>
+        <tr>
+            <td>Usage</td>
+            <td>Still widely used, but addresses are limited</td>
+            <td>Next-gen protocol designed to solve IPv4 shortage</td>
+        </tr>
+    </table>
+    </center>
+    <br><br>
+    <hr>
+
+     <center><h2>What is MAC Address?</h2></center>
+    <center><p> A MAC (Media Access Control) Address is a unique, permanent serial number burned into every network-capable hardware (like Wi-Fi card, phone, smart TV, etc.).</p>
+   <p><b>Length:</b>48-bit number (12 hexadecimal digits)</p>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <tr>
+            <th>Format</th>
+            <th>Example</th>
+            <th>Usage</th>
+        </tr>
+        <tr>
+            <td>Colon-Separated</td>
+            <td>3C:22:FB:A3:B4:C5</td>
+            <td>Most Common</td>
+        </tr>
+        <tr>
+            <td>Hyphen-Separated</td>
+            <td>3C-22-FB-A3-B4-C5</td>
+            <td>Windows</td>
+        </tr>
+        <tr>
+            <td>Period-Separated</td>
+            <td>3c22.fba3.b4c5</td>
+            <td>Cisco Devices</td>
+        </tr>
+        <tr>
+            <td>No Separator</td>
+            <td>3C22FBA3B4C5</td>
+            <td>Some Software</td>
+        </tr>
+    </table></center>
+<br><br>
+<hr>
+    <center><h2>What is Port Number?</h2></center>
+    <center>
+        <p>
+        Port numbers are <b>16-bit identifiers (0–65535)</b> used to direct traffic 
+        to correct applications/services on a device.
+    </p>
+
+    <h3>Categories of Port Numbers</h3>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <tr>
+            <th>Category</th>
+            <th>Range</th>
+            <th>Details</th>
+            <th>Examples</th>
+        </tr>
+        <tr>
+            <td>Well-Known Ports</td>
+            <td>0 - 1023</td>
+            <td>Reserved for standard services, needs admin rights</td>
+            <td>80 (HTTP), 443 (HTTPS), 22 (SSH), 25 (SMTP)</td>
+        </tr>
+        <tr>
+            <td>Registered Ports</td>
+            <td>1024 - 49151</td>
+            <td>Used by specific apps, no admin rights needed</td>
+            <td>3000 (Node/React), 27017 (MongoDB), 3306 (MySQL)</td>
+        </tr>
+        <tr>
+            <td>Dynamic/Ephemeral Ports</td>
+            <td>49152 - 65535</td>
+            <td>Temporary, private use by clients</td>
+            <td>Assigned randomly by OS during connections</td>
+        </tr>
+    </table>
+    </center>
+<br><br>
+<hr>
+
+    <center><h2>What is DNS (Domain Name System)?</h2></center>
+   <center>
+     <p>
+        DNS translates <b>human-friendly domain names</b> into <b>IP addresses</b>. 
+        It works in steps: cache lookup, recursive resolver, root servers, 
+        TLD servers, and authoritative servers.
+    </p>
+
+    <h3>DNS Resolution Steps</h3>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <tr>
+            <th>Step</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>1. Local Cache</td>
+            <td>Checks browser, OS, or router cache</td>
+        </tr>
+        <tr>
+            <td>2. Recursive Resolver</td>
+            <td>Usually ISP’s DNS server (or Google 8.8.8.8, Cloudflare 1.1.1.1)</td>
+        </tr>
+        <tr>
+            <td>3. Root Servers</td>
+            <td>Directs to TLD servers (e.g., for .com)</td>
+        </tr>
+        <tr>
+            <td>4. TLD Servers</td>
+            <td>Directs to authoritative servers for the domain</td>
+        </tr>
+        <tr>
+            <td>5. Authoritative Server</td>
+            <td>Gives the final IP address for the domain</td>
+        </tr>
+        <tr>
+            <td>6. Response</td>
+            <td>IP sent back to browser, cached for TTL</td>
+        </tr>
+    </table>
+   </center>
+   <br><br>
+<hr>
+<center><img src="https://assets-v2.lottiefiles.com/a/25ef6df8-1174-11ee-9920-5b8f0f3778b4/cF6PdBQ28c.gif" alt="DNS" width="600" height="400"></center>
+<center><a href="webdev.html">Next ➝ What is Web Development?</a></center>
+</body>
+</html>
